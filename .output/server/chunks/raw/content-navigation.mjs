@@ -1,0 +1,5 @@
+// ROLLUP_NO_REPLACE 
+ const contentNavigation = "[{\"title\":\"Articles\",\"_path\":\"/articles\",\"children\":[{\"title\":\"Navigating Medical Education Loans: A Doctor's Survival Guide\",\"_path\":\"/articles/education-loans-for-doctors\"},{\"title\":\"Securing Healthcare Jobs Abroad: Essential Strategies for IMGs\",\"_path\":\"/articles/healthcare-jobs-abroad\"},{\"title\":\"Managing Burnout and Stress during Residency\",\"_path\":\"/articles/managing-stress-in-medical-residency\"},{\"title\":\"Top Medical Entrance Exams Worldwide: A Complete Blueprint\",\"_path\":\"/articles/medical-entrance-exams\"},{\"title\":\"Crafting a Winning Residency Personal Statement\",\"_path\":\"/articles/residency-personal-statement-tips\"},{\"title\":\"shafi ullah afridi\",\"_path\":\"/articles/shafi-ullah-afridi\"},{\"title\":\"The Rise of Telemedicine: New Frontiers for Specialists\",\"_path\":\"/articles/telemedicine-opportunities-for-specialists\"},{\"title\":\"Visa Guide for International Medical Graduates (IMGs)\",\"_path\":\"/articles/visa-guide-for-international-doctors\"}]}]";
+
+export { contentNavigation as default };
+//# sourceMappingURL=content-navigation.mjs.map
